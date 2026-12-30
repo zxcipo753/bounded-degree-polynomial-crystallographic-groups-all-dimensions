@@ -10,6 +10,7 @@
 \numberwithin{equation}{section}
 \newtheorem*{mainthm}{Main theorem}
 \newtheorem*{dimthm}{Dimension theorem}
+\newtheorem*{nilcor}{Corollary}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -82,18 +83,19 @@ of the series and unchanged under passage to finite index, so it also defines
 $h$ for virtually polycyclic groups. The theorem permits both torsion and a
 finite ineffective kernel.
 
-\begin{corollary}[Generalized NIL-affine Auslander conjecture]
+\begin{nilcor}[Generalized NIL-affine Auslander conjecture]
 Let $N$ be a connected simply connected nilpotent real Lie group of dimension $n\ge 1$
 and nilpotency class $c$. Every properly discontinuous cocompact subgroup
 $\Pi\le N\rtimes\operatorname{Aut}(N)$ is virtually polycyclic of Hirsch length $n$.
-\end{corollary}
+\end{nilcor}
 
 \begin{proof}
 Identify $N$ with its Lie algebra $\mathfrak n\cong\mathbb R^n$ via the global
 exponential diffeomorphism $\exp\colon\mathfrak n\xrightarrow{\sim} N$.
-In these Malcev coordinates, every automorphism $a\in\operatorname{Aut}(N)$ acts
-linearly on $\mathfrak n$, while left translation by $p=\exp(X)\in N$ is given by the
-Baker--Campbell--Hausdorff polynomial $Y\mapsto X+Y+\frac12[X,Y]+\cdots$ of total
+In these exponential coordinates of the first kind, every automorphism $a\in\operatorname{Aut}(N)$ acts
+linearly on $\mathfrak n$ via $A=da_e$, while left translation by $p=\exp(X)\in N$ and its inverse are given by the
+Baker--Campbell--Hausdorff polynomials $Y\mapsto\operatorname{BCH}(X,AY)$ and
+$Z\mapsto A^{-1}\operatorname{BCH}(-X,Z)$ of total
 degree at most $c$ because all $(c+1)$-fold commutators vanish in $\mathfrak n$.
 Hence $N\rtimes\operatorname{Aut}(N)$ embeds into $\operatorname{Aut}_{\mathrm{poly}}(\mathbb R^n)$
 with uniform degree bound $b=c$, and the Main Theorem applies directly.
@@ -144,7 +146,7 @@ reductive subgroup and proves the corresponding result for simple Levi
 factors of real rank at most one~\cite[Conjecture 2 and Theorem 1.2]{To16}.
 We derive the fixed point from the polynomial action, with no rank restriction.
 
-Chapters~\ref{ch:2}--\ref{ch:14} adapt the dimension argument of our paper on
+Chapters~\ref{ch:2}--\ref{ch:14} adapt the dimension argument (specifically the Dimension theorem for $U/B$ with possibly nonnormal $B$) of our companion paper on
 affine crystallographic groups~\cite{PW} and retain parts of its exposition.
 We give the proof on $U/B$, including the estimates used in the induction. The affine conclusion alone
 would leave a gap, since properness is given on the graph and need not hold
@@ -754,19 +756,20 @@ mod-two homology isomorphism by the single nonzero row of the fiber spectral seq
 is acyclic and nonempty. The other spectral sequence has the same surviving corner. We obtain
 transitivity of $G_0$ on $Z(\mathbb R)$.
 
-For the split torus test, pass to the one-point compactification
-$Z^+=Z(\mathbb C)\cup\{\infty\}$ (with the induced conjugation and finite $2$-group action
-fixing $\infty$) and apply the parity argument first to conjugation alone. By mod-two
-Poincar\'e duality on the real manifold,
+For the split torus test, real mod-two acyclicity and mod-two Poincar\'e duality on the smooth real
+$n$-manifold $Z(\mathbb R)$ give $\chi_c(Z(\mathbb R))=(-1)^n$. Applying the semialgebraic orbit-count
+argument of \S\ref{sec:1.1} to complex conjugation $\sigma$ on $Z(\mathbb C)$ yields
 \[
   \chi_c(Z(\mathbb C))\equiv \chi_c(Z(\mathbb R))
-          =(-1)^n\pmod 2,
+          =(-1)^n\equiv 1\pmod 2.
 \]
-so for any finite $2$-group $P$ acting on $Z^+$ the Smith fixed-point locus $(Z^+)^P$ is a
-mod-two cohomology sphere of nonnegative dimension; because $\infty$ is fixed, $(Z^+)^P$
-contains at least one real point in $Z(\mathbb R)$ outside $\{\infty\}$.
-The cyclic test in the equivariant embedding, using this odd characteristic, gives a real split-torus
-fixed point $o\in Z(\mathbb R)$. If there are no nonzero weights take any real point.
+If there are no nonzero weights take any real point $o\in Z(\mathbb R)$. Otherwise choose the cyclic
+test element $t$ of \S\ref{sec:1.1} in the equivariant embedding above; since $\sigma t\sigma=t^{-1}$,
+the group $P=\langle t,\sigma\rangle$ is a finite $2$-group of real semialgebraic transformations of
+$Z(\mathbb C)$. Applying the same semialgebraic orbit count to $P$ on $Z(\mathbb C)$ gives
+$\chi_c(Z(\mathbb C)^P)\equiv \chi_c(Z(\mathbb C))\equiv 1\pmod 2$, so $Z(\mathbb C)^P$ is nonempty.
+Any point $o\in Z(\mathbb C)^P$ is real because $\sigma(o)=o$ and is fixed by the entire split torus
+by the choice of $t$.
 
 The stabilizer $J$ in $G_0$ has finitely many components by semialgebraicity. Use the maximal compact
 subgroup theorem for Lie groups with finitely many components, including the homotopy equivalence of
@@ -2439,8 +2442,15 @@ corresponding coordinates are identical, and the designated test axes retain the
 limits are still limits of actual group graphs, by first taking the original limit for fixed power and
 then a diagonal sequence. In the product case the components tending to identity retain that property.
 The final Pl\"ucker line is invariant under the positive diagonal of moduli, by taking the highest
-occupied weight. Its plane consequently splits over the distinct axes, with a subspace in the two
-copies of each axis. A one-dimensional such subspace projects nontrivially to both copies by the
+occupied weight, so its plane splits over equal-modulus spaces. The only remaining equal-modulus tie
+is a split odd type~$D$ hyperbolic plane with null basis $z,z'$ satisfying $B(z,z')=1$, where $z$ is
+the returning axis. In the two copies of this plane the limiting relation is totally isotropic for
+$B\oplus(-B)$ and has dimension two (since each other paired block contributes at most two dimensions
+and the total attains the sum of these upper bounds), and it contains $(z,z)$. Orthogonality to
+$(z,z)$ forces any second generator to have the form $(az+bz',cz+bz')$, whose $B\oplus(-B)$ norm
+square is $2b(a-c)=0$; if $b\ne0$ then $a=c$ and the block is diagonal, while if $b=0$ independence
+gives the two independent copies of $z$. Hence in every case the plane splits over the distinct axes,
+with a subspace in the two copies of each axis. A one-dimensional such subspace projects nontrivially to both copies by the
 common coordinate support in \eqref{eq:6.5}. Indeed if one projection vanished, every nonzero
 Pl\"ucker coordinate would be interchanged with a zero one.
 
@@ -4241,7 +4251,7 @@ identity on the linear diagonal. Suppose $C,d_\epsilon$ act linearly, preserving
 inducing the given automorphisms, and commute with each other. Suppose $D_1$ is real diagonalizable on
 $Y,\operatorname{Lie}N$. Write $Z=Y^C$, with $Z_{<0},Z_0,Z_{\ge0}$ referring to $D_1$-weights. If a
 linear map $\theta$ fixes $Z_{\ge0}$ pointwise, then for $g=A d_\epsilon^l$ as in \eqref{eq:11.2} with
-$\epsilon>0$, all
+$\epsilon>0$ and for every integer $n\ge 0$, all
 \begin{equation}\label{eq:11.5}
   g^n\theta g^{-n}
 \end{equation}
@@ -5197,8 +5207,8 @@ $q\ge2$, the only possible moved zero weight below the dimension threshold is th
 module. Even rank fixes its central line and the absolute longest element negates every nonzero
 weight. In odd rank the defining type, whenever it occurs outside $\mathcal T$, enters the plane
 argument. It gives a strict saving either in \eqref{eq:13.4} when its subproduct is selected there or
-in the first row of \eqref{eq:13.2} when its own sign is used. A factor never selected cannot leave
-positive cost in \eqref{eq:13.5}. The factors in $\mathcal T$, including those appearing in tensor
+in the first row of \eqref{eq:13.2} when its own sign is used. Under equality in \eqref{eq:13.5}, every
+factor of positive reserved cost must be selected. The factors in $\mathcal T$, including those appearing in tensor
 products, are covered by \eqref{eq:12.2} and its equality conditions. This reasoning uses the same
 induction with any number of additional simple factors.
 
@@ -5629,7 +5639,7 @@ G.~D.~Mostow,
 \bibitem{PW}
 Q.~Peng and P.~Wu,
 The Auslander conjecture in all dimensions via semisimple projection dimension bounds,
-preprint (2026), \href{https://doi.org/10.5281/zenodo.25774978}{doi:10.5281/zenodo.25774978}.
+preprint (2026), \href{https://doi.org/10.5281/zenodo.25777095}{doi:10.5281/zenodo.25777095}.
 
 \bibitem{Selberg}
 A.~Selberg, On discontinuous groups in higher-dimensional symmetric spaces,
