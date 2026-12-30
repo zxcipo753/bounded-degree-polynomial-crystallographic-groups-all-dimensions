@@ -2,7 +2,7 @@
   "title": "Virtual Polycyclicity of Bounded-Degree Polynomial Crystallographic Groups in All Dimensions",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "Let a group act properly discontinuously and cocompactly on real n-space by polynomial diffeomorphisms of uniformly bounded degree. We prove that it is virtually polycyclic of Hirsch length n, allowing torsion. In a finite-dimensional evaluation representation, we show that the connected algebraic hull acts transitively on the real evaluation graph and that a real Levi subgroup fixes a point of the graph. We then divide out the solvable kernel and prove a strict dimension bound for the remaining discrete semisimple projections. This bound contradicts the top homology of the compact quotient if a noncompact simple factor remains. We also give explicit degree bounds for a polynomial change to nilpotent group coordinates and prove a corresponding result for regular actions on smooth real affine varieties with nonempty mod-two acyclic real locus. As a direct corollary via exponential Malcev coordinates, we also establish the generalized Auslander conjecture for all properly discontinuous cocompact NIL-affine crystallographic groups on connected simply connected nilpotent real Lie groups in all dimensions.",
+  "description": "For every n ≥ 1, any group acting properly discontinuously and cocompactly on real n-space by polynomial diffeomorphisms of uniformly bounded degree is virtually polycyclic of Hirsch length n. Torsion and finite action kernels are allowed. We find a real Levi fixed point on the evaluation graph and descend through the solvable kernel. The dimension theorem of Peng and Wu for proper actions on unipotent homogeneous spaces then excludes noncompact simple factors by the top homology of the reduced compact quotient. We deduce the generalized Auslander conjecture for NIL-affine crystallographic actions. For fixed n we bound the degree of the change to exponential coordinates linearly in the original degree bound. For polynomial crystallographic actions preserving a coordinate projection with properly discontinuous base image, bounded degree on the base and bounded degree of the kernel on each fiber imply a uniform bound on the total space. For regular actions of real linear algebraic groups on smooth real varieties with nonempty mod-two acyclic real locus, we prove virtual polycyclicity of crystallographic subgroups and identify an open affine-space orbit containing all real points.",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -16,7 +16,7 @@
     }
   ],
   "publication_date": "2026-12-30",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "language": "eng",
   "keywords": [
     "polynomial crystallographic groups",

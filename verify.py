@@ -2,7 +2,7 @@
 """Finite, exact checks for the polynomial reduction and dimension estimates.
 
 Run with python3 -IB -W error verify.py. Standard library only.
-These are arithmetic and convention checks. The geometric arguments are proved in the accompanying paper.
+For the proofs see §§1–4 and Appendices B–C of the paper and the cited results of Peng–Wu (#334 v1.2.0).
 """
 
 from fractions import Fraction as F
@@ -307,7 +307,7 @@ def clifford_check():
 
 def minor_check():
     # Two rank-two arrays (a sum of two separable products each).
-    # The all-pairs failure test leads to the two different restrictions of §6.1.
+    # The two restrictions in Peng–Wu (#334 v1.2.0), §6.1, Lemma 6.1.
     n, k, z = 8, 27, 3  # rank bound 2, z^2 = K/3
     vertices = tuple(range(n))
     small, corner = 0, 0
@@ -379,7 +379,7 @@ def filtered_product_check():
 
 
 def junction_check():
-    """Affine test for (11.12)–(11.18). h_T and d need not commute."""
+    """Peng–Wu (#334 v1.2.0), §11.4, (11.12), (11.14)–(11.16). h_T and d need not commute."""
     def affine(a, b, c, e, x=0, y=0):
         return ((a, b, x), (c, e, y), (0, 0, 1))
 
@@ -475,8 +475,8 @@ def weight_check():
 
 def compact_split_check():
     # Two sl2 factors with independently sheared compact generators and
-    # two central directions. Seed with one mixed split generator plus
-    # the central split line. Coordinates per sl2 are (a,b,c) for
+    # two central directions. Add the central split line and one mixed
+    # generator, split modulo the compact center. Each sl2 uses (a,b,c) for
     # [[a,b],[c,-a]]. Compute the Lie closure over Q without floats.
     def bracket(x, y):
         out = []
