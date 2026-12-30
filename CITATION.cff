@@ -1,4 +1,4 @@
-cff-version: "1.1.0"
+cff-version: "1.2.0"
 message: "Please cite the accompanying paper when using these calculations."
 type: software
 title: "Virtual Polycyclicity of Bounded-Degree Polynomial Crystallographic Groups in All Dimensions"
@@ -10,10 +10,12 @@ authors:
   - family-names: Wu
     given-names: Peiwei
     orcid: "https://orcid.org/0009-0008-3096-1669"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-30"
+doi: "10.5281/zenodo.25776886"
+repository-code: "https://github.com/zxcipo753/bounded-degree-polynomial-crystallographic-groups-all-dimensions"
 preferred-citation:
-  type: article
+  type: unpublished
   title: "Virtual Polycyclicity of Bounded-Degree Polynomial Crystallographic Groups in All Dimensions"
   authors:
     - family-names: Peng
@@ -23,5 +25,6 @@ preferred-citation:
     - family-names: Wu
       given-names: Peiwei
       orcid: "https://orcid.org/0009-0008-3096-1669"
+  doi: "10.5281/zenodo.25776886"
   year: 2026
   month: 12

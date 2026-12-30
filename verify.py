@@ -2,7 +2,7 @@
 """Finite, exact checks for the polynomial reduction and dimension estimates.
 
 Run with python3 -IB -W error verify.py. Standard library only.
-For the proofs see §§1–4 and Appendices B–C of the paper and the cited results of Peng–Wu (#334 v1.2.0).
+For the proofs see §§1–4 and Appendices B–C of the paper and the cited results of Peng–Wu (Zenodo 10.5281/zenodo.25781130).
 """
 
 from fractions import Fraction as F
@@ -307,7 +307,7 @@ def clifford_check():
 
 def minor_check():
     # Two rank-two arrays (a sum of two separable products each).
-    # The two restrictions in Peng–Wu (#334 v1.2.0), §6.1, Lemma 6.1.
+    # The two restrictions in Peng–Wu (Zenodo 10.5281/zenodo.25781130), §6.1, Lemma 6.1.
     n, k, z = 8, 27, 3  # rank bound 2, z^2 = K/3
     vertices = tuple(range(n))
     small, corner = 0, 0
@@ -379,7 +379,7 @@ def filtered_product_check():
 
 
 def junction_check():
-    """Peng–Wu (#334 v1.2.0), §11.4, (11.12), (11.14)–(11.16). h_T and d need not commute."""
+    """Peng–Wu (Zenodo 10.5281/zenodo.25781130), §11.4, (11.12), (11.14)–(11.16). h_T and d need not commute."""
     def affine(a, b, c, e, x=0, y=0):
         return ((a, b, x), (c, e, y), (0, 0, 1))
 

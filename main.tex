@@ -2401,8 +2401,18 @@ Appendix~\ref{weights}. These finite tests check identities and
 conventions. The classification, limit arguments and dimension bounds
 require the proofs here and in~\cite{PW}.
 
+\section*{Formalization}
+\begin{samepage}
+The accompanying Lean~4 library proves the filtered product estimate
+(Lemma~B.2) and the support Gram matrix identity (Lemma~C.1).
+It also treats the line and translation lattices and proves auxiliary
+results on evaluation, descent, weights and degree bounds. The general
+Levi fixed point argument, the dimension theorem of~\cite{PW}, the
+main theorem and the NIL-affine corollary remain outside these proofs.\par
+\end{samepage}
+
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \phantomsection\addcontentsline{toc}{section}{References}
 \begin{thebibliography}{99}
