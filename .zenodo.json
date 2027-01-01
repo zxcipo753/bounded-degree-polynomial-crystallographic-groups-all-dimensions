@@ -2,7 +2,7 @@
   "title": "Virtual Polycyclicity of Bounded-Degree Polynomial Crystallographic Groups in All Dimensions",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "For every n ≥ 1, any group acting properly discontinuously and cocompactly on real n-space by polynomial diffeomorphisms of uniformly bounded degree is virtually polycyclic of Hirsch length n. Torsion and finite action kernels are allowed. We find a real Levi fixed point on the evaluation graph and descend through the solvable kernel. The dimension theorem of Peng and Wu for proper actions on unipotent homogeneous spaces then excludes noncompact simple factors by the top homology of the reduced compact quotient. We deduce the generalized Auslander conjecture for NIL-affine crystallographic actions. For fixed n we bound the degree of the change to exponential coordinates linearly in the original degree bound. For polynomial crystallographic actions preserving a coordinate projection with properly discontinuous base image, bounded degree on the base and bounded degree of the kernel on each fiber imply a uniform bound on the total space. For regular actions of real linear algebraic groups on smooth real varieties with nonempty mod-two acyclic real locus, we prove virtual polycyclicity of crystallographic subgroups and identify an open affine-space orbit containing all real points. The Stage-1 Lean 4 library proves the filtered product estimate and the support Gram matrix identity and covers selected steps toward the main theorem.",
+  "description": "First released on 2026-12-30 (v1 DOI: 10.5281/zenodo.25776887). The 2027-01-01 revision supplies the full projection-dimension and universal-index proofs, sharpens the intermediate-stabilizer and plane conjugacy bounds, and adds the closed-stabilizer formula, single-fiber and plane-power criteria, and automatic boundedness for projection-preserving crystallographic actions in dimension three. For every n ≥ 1, any group acting properly discontinuously and cocompactly on real n-space by polynomial diffeomorphisms of uniformly bounded degree is virtually polycyclic of Hirsch length n. Torsion and finite action kernels are allowed. We find a real Levi fixed point on the evaluation graph, descend through the solvable radical and prove the dimension estimate for proper actions on unipotent homogeneous spaces used in the argument. Consequences include the generalized NIL-affine Auslander conjecture, a Hirsch length formula for closed stabilizers in nilpotent groups, bounds on polynomial changes to exponential coordinates and a criterion for smooth real varieties with nonempty mod-two acyclic real locus. For polynomial crystallographic actions preserving a coordinate projection, the base image acts properly discontinuously exactly when the kernel acts cocompactly on one fiber. Under this condition, bounded degree on the base and bounded degree for the kernel on a single algebraically generic fiber imply a uniform bound on the total space. In dimension three the degree bound is automatic for polynomial crystallographic actions preserving a coordinate projection onto either a line or a plane, even when the base action is not proper.",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -14,7 +14,7 @@
     }
   ],
   "publication_date": "2026-12-30",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "language": "eng",
   "keywords": [
     "polynomial crystallographic groups",
@@ -27,11 +27,6 @@
   "access_right": "open",
   "related_identifiers": [
     {
-      "relation": "isVersionOf",
-      "identifier": "10.5281/zenodo.25776886",
-      "scheme": "doi"
-    },
-    {
       "relation": "isNewVersionOf",
       "identifier": "10.5281/zenodo.25791611",
       "scheme": "doi"
@@ -40,6 +35,14 @@
       "relation": "isSupplementedBy",
       "identifier": "https://github.com/zxcipo753/bounded-degree-polynomial-crystallographic-groups-all-dimensions",
       "scheme": "url"
+    }
+  ],
+  "notes": "First published 2026-12-30. Manuscript revised 2027-01-01. Correspondence to Qian Peng (qianpeng@student.unimelb.edu.au).",
+  "contributors": [
+    {
+      "name": "Peng, Qian",
+      "type": "ContactPerson",
+      "orcid": "0009-0009-2486-2485"
     }
   ]
 }
